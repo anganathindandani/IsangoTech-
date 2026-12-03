@@ -1,7 +1,7 @@
 # IsangoTech HQ Log
 
 The one place to check before any task: what IsangoTech is aiming for, where the business stands, and what each bot is doing.  
-Last updated: 30 November 2026 (EOD)
+Last updated: 3 December 2026 (EOD)
 
 ## How to use this log
 - Start of every session: the manager reads this log first.
@@ -99,6 +99,9 @@ Newest first.
 
 | Date | What happened | Next step |
 |------|---------------|-----------|
+| 3 Dec 2026 (EOD) | End-of-day close: no further changes to pipeline (still 9 leads, 0/5 founding slots used) or decisions. Lead Hunter drafts and held-lead scripts remain ready and unsent. No outreach or product advances recorded today. Touch by Nox call still outstanding. | Tomorrow: fact-check and send openers (5 new + held leads); call Touch by Nox; advance WhatsApp Assistant/Meta verification; confirm website deploy reflects the new positioning. |
+| 2 Dec 2026 (EOD) | End-of-day close: no further changes to pipeline (still 9 leads, 0/5 founding slots used) or decisions. Lead Hunter drafts and held-lead scripts remain ready and unsent. No outreach or product advances recorded today. Touch by Nox call still outstanding. | Tomorrow: fact-check and send openers (5 new + held leads); call Touch by Nox; advance WhatsApp Assistant/Meta verification; confirm website deploy reflects the new positioning. |
+| 1 Dec 2026 (EOD) | End-of-day close: no further changes to pipeline (still 9 leads, 0/5 founding slots used) or decisions. Lead Hunter drafts and held-lead scripts remain ready and unsent. No outreach or product advances recorded today. Touch by Nox call still outstanding. | Tomorrow: fact-check and send openers (5 new + held leads); call Touch by Nox; advance WhatsApp Assistant/Meta verification; confirm website deploy reflects the new positioning. |
 | 30 Nov 2026 (EOD) | End-of-day close: no further changes to pipeline (still 9 leads, 0/5 founding slots used) or decisions. Lead Hunter drafts and held-lead scripts remain ready and unsent. No outreach or product advances recorded today. Touch by Nox call still outstanding. | Tomorrow: fact-check and send openers (5 new + held leads); call Touch by Nox; advance WhatsApp Assistant/Meta verification; confirm website deploy reflects the new positioning. |
 | 29 Nov 2026 (EOD) | End-of-day close: no further changes to pipeline (still 9 leads, 0/5 founding slots used) or decisions. Lead Hunter drafts and held-lead scripts remain ready and unsent. No outreach or product advances recorded today. Touch by Nox call still outstanding. | Tomorrow: fact-check and send openers (5 new + held leads); call Touch by Nox; advance WhatsApp Assistant/Meta verification; confirm website deploy reflects the new positioning. |
 | 28 Nov 2026 (EOD) | End-of-day close: no further changes to pipeline (still 9 leads, 0/5 founding slots used) or decisions. Lead Hunter drafts and held-lead scripts remain ready and unsent. No outreach or product advances recorded today. Touch by Nox call still outstanding. | Tomorrow: fact-check and send openers (5 new + held leads); call Touch by Nox; advance WhatsApp Assistant/Meta verification; confirm website deploy reflects the new positioning. |
