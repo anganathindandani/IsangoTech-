@@ -1,7 +1,7 @@
 # IsangoTech HQ Log
 
 The one place to check before any task: what IsangoTech is aiming for, where the business stands, and what each bot is doing.  
-Last updated: 11 December 2026
+Last updated: 12 December 2026
 
 ## How to use this log
 - Start of every session: the manager reads this log first.
@@ -99,6 +99,7 @@ Newest first.
 
 | Date | What happened | Next step |
 |------|---------------|-----------|
+| 12 Dec 2026 (EOD) | End-of-day close: no further changes to pipeline (still 9 leads, 0/5 founding slots used) or decisions. Lead Hunter drafts and held-lead scripts remain ready and unsent. No outreach or product advances recorded today. Touch by Nox call still outstanding. | Tomorrow: fact-check and send openers (5 new + held leads); call Touch by Nox; advance WhatsApp Assistant/Meta verification; confirm website deploy reflects the new positioning. |
 | 11 Dec 2026 (EOD) | End-of-day close: weekly review completed earlier today (pipeline unchanged at 9 leads, 0/5 founding slots). No further changes to pipeline, decisions, or product/website activity after the review. Lead Hunter drafts and held-lead scripts remain ready and unsent. Touch by Nox call still outstanding. | Tomorrow: fact-check and send openers (5 new + held leads); call Touch by Nox; advance WhatsApp Assistant/Meta verification; confirm website deploy reflects the new positioning. |
 | 11 Dec 2026 | Weekly review: pipeline unchanged (9 leads, 0/5 founding slots); no new wins or advances; stuck on unsent outreach (fact-checks/POPIA/founder execution), outstanding Touch by Nox call, and Meta verification. Next week focus: send openers + call Nox, complete Meta verification, advance Assistant hardening. | Execute first outreach and call; advance Meta/Assistant. |
 | 9 Dec 2026 (EOD) | End-of-day close: no further changes to pipeline (still 9 leads, 0/5 founding slots used) or decisions. Lead Hunter drafts and held-lead scripts remain ready and unsent. No outreach or product advances recorded today. Touch by Nox call still outstanding. | Tomorrow: fact-check and send openers (5 new + held leads); call Touch by Nox; advance WhatsApp Assistant/Meta verification; confirm website deploy reflects the new positioning. |
